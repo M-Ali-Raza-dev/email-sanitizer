@@ -1,0 +1,18 @@
+{
+    "name":  "email-sanitizer",
+    "version":  "1.0.0",
+    "type":  "module",
+    "description":  "Trim, lowercase, strip invisible characters, and validate format of an email column.",
+    "main":  "index.js",
+    "scripts":  {
+                    "start":  "node index.js"
+                },
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "license":  "MIT",
+    "dependencies":  {
+                         "csv-parse":  "latest",
+                         "csv-stringify":  "latest"
+                     }
+}
